@@ -1,0 +1,2261 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "Production Planning API",
+    "description": "API برای مدیریت فرم‌های برنامه عملیاتی تولید",
+    "version": "v1"
+  },
+  "paths": {
+    "/api/EquipmentControlForms": {
+      "get": {
+        "tags": [
+          "EquipmentControlForms"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/EquipmentControlFormResponseDto"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/EquipmentControlFormResponseDto"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/EquipmentControlFormResponseDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "EquipmentControlForms"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EquipmentControlFormDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EquipmentControlFormDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/EquipmentControlFormDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/EquipmentControlFormResponseDto"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EquipmentControlFormResponseDto"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EquipmentControlFormResponseDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/EquipmentControlForms/{id}": {
+      "get": {
+        "tags": [
+          "EquipmentControlForms"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/EquipmentControlFormResponseDto"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EquipmentControlFormResponseDto"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EquipmentControlFormResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "EquipmentControlForms"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EquipmentControlFormDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EquipmentControlFormDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/EquipmentControlFormDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "EquipmentControlForms"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/LineChangeAnnouncementForms": {
+      "get": {
+        "tags": [
+          "LineChangeAnnouncementForms"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/LineChangeAnnouncementFormDto"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/LineChangeAnnouncementFormDto"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/LineChangeAnnouncementFormDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "LineChangeAnnouncementForms"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LineChangeAnnouncementFormDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LineChangeAnnouncementFormDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/LineChangeAnnouncementFormDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/LineChangeAnnouncementFormDto"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LineChangeAnnouncementFormDto"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LineChangeAnnouncementFormDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/LineChangeAnnouncementForms/{id}": {
+      "get": {
+        "tags": [
+          "LineChangeAnnouncementForms"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/LineChangeAnnouncementFormDto"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LineChangeAnnouncementFormDto"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LineChangeAnnouncementFormDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "LineChangeAnnouncementForms"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LineChangeAnnouncementFormDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LineChangeAnnouncementFormDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/LineChangeAnnouncementFormDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/LineChangeAnnouncementFormDto"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LineChangeAnnouncementFormDto"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LineChangeAnnouncementFormDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "LineChangeAnnouncementForms"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/LineChangeAnnouncementForms/search": {
+      "get": {
+        "tags": [
+          "LineChangeAnnouncementForms"
+        ],
+        "parameters": [
+          {
+            "name": "number",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/LineChangeAnnouncementFormDto"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/LineChangeAnnouncementFormDto"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/LineChangeAnnouncementFormDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/ProductionDeviationForms": {
+      "get": {
+        "tags": [
+          "ProductionDeviationForms"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ProductionDeviationFormDto"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ProductionDeviationFormDto"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ProductionDeviationFormDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "ProductionDeviationForms"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ProductionDeviationFormDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ProductionDeviationFormDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ProductionDeviationFormDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProductionDeviationFormDto"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProductionDeviationFormDto"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProductionDeviationFormDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/ProductionDeviationForms/{id}": {
+      "get": {
+        "tags": [
+          "ProductionDeviationForms"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProductionDeviationFormDto"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProductionDeviationFormDto"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProductionDeviationFormDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "ProductionDeviationForms"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ProductionDeviationFormDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ProductionDeviationFormDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ProductionDeviationFormDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProductionDeviationFormDto"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProductionDeviationFormDto"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProductionDeviationFormDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "ProductionDeviationForms"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/ProductionDeviationForms/search": {
+      "get": {
+        "tags": [
+          "ProductionDeviationForms"
+        ],
+        "parameters": [
+          {
+            "name": "number",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ProductionDeviationFormDto"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ProductionDeviationFormDto"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ProductionDeviationFormDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/ProductionForms": {
+      "get": {
+        "tags": [
+          "ProductionForms"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ProductionFormResponseDto"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ProductionFormResponseDto"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ProductionFormResponseDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "ProductionForms"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ProductionFormDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ProductionFormDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ProductionFormDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProductionFormResponseDto"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProductionFormResponseDto"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProductionFormResponseDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/ProductionForms/{id}": {
+      "get": {
+        "tags": [
+          "ProductionForms"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProductionFormResponseDto"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProductionFormResponseDto"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProductionFormResponseDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "ProductionForms"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ProductionFormDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ProductionFormDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ProductionFormDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "ProductionForms"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Products": {
+      "get": {
+        "tags": [
+          "Products"
+        ],
+        "parameters": [
+          {
+            "name": "search",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1
+            }
+          },
+          {
+            "name": "pageSize",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 10
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProductWarehouseListDto"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProductWarehouseListDto"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProductWarehouseListDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Products/{id}": {
+      "get": {
+        "tags": [
+          "Products"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProductWarehouseDto"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProductWarehouseDto"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProductWarehouseDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Products/by-code/{productCode}": {
+      "get": {
+        "tags": [
+          "Products"
+        ],
+        "parameters": [
+          {
+            "name": "productCode",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProductWarehouseDto"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProductWarehouseDto"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProductWarehouseDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "DailyScheduleDto": {
+        "required": [
+          "dayNumber"
+        ],
+        "type": "object",
+        "properties": {
+          "dayNumber": {
+            "maximum": 7,
+            "minimum": 1,
+            "type": "integer",
+            "format": "int32"
+          },
+          "dayName": {
+            "maxLength": 50,
+            "type": "string",
+            "nullable": true
+          },
+          "date": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "productionAmount": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "startTime": {
+            "maxLength": 20,
+            "type": "string",
+            "nullable": true
+          },
+          "endTime": {
+            "maxLength": 20,
+            "type": "string",
+            "nullable": true
+          },
+          "notes": {
+            "maxLength": 500,
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "EquipmentControlFormDto": {
+        "type": "object",
+        "properties": {
+          "formNumber": {
+            "maxLength": 50,
+            "type": "string",
+            "nullable": true
+          },
+          "revisionNumber": {
+            "maxLength": 10,
+            "type": "string",
+            "nullable": true
+          },
+          "revisionDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "formDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "inquiryNumber": {
+            "maxLength": 50,
+            "type": "string",
+            "nullable": true
+          },
+          "productType": {
+            "maxLength": 50,
+            "type": "string",
+            "nullable": true
+          },
+          "lineNumber": {
+            "maxLength": 50,
+            "type": "string",
+            "nullable": true
+          },
+          "productId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "productCode": {
+            "maxLength": 50,
+            "type": "string",
+            "nullable": true
+          },
+          "productName": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "orderQuantity": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "warehouseControlDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "guidanceControlDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "machineInspectionDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "dateAndName": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "machineBuildDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "firstLineControlFirst": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "firstLineControlSecond": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "lineEquipments": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/LineEquipmentDto"
+            },
+            "nullable": true
+          },
+          "ebiKeys": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "headGauger": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "rollers": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "plasticCutter": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "coldHandBase": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "isTestMapAvailable": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "testMapNotes": {
+            "maxLength": 1000,
+            "type": "string",
+            "nullable": true
+          },
+          "packagingEquipments": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PackagingEquipmentDto"
+            },
+            "nullable": true
+          },
+          "planningExpertSignature": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "planningExpertSignatureDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "qcSupervisorSignature": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "qcSupervisorSignatureDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "designSupervisorSignature": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "designSupervisorSignatureDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "managementSignature": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "managementSignatureDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "packagingManagerSignature": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "packagingManagerSignatureDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "EquipmentControlFormResponseDto": {
+        "type": "object",
+        "properties": {
+          "formNumber": {
+            "maxLength": 50,
+            "type": "string",
+            "nullable": true
+          },
+          "revisionNumber": {
+            "maxLength": 10,
+            "type": "string",
+            "nullable": true
+          },
+          "revisionDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "formDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "inquiryNumber": {
+            "maxLength": 50,
+            "type": "string",
+            "nullable": true
+          },
+          "productType": {
+            "maxLength": 50,
+            "type": "string",
+            "nullable": true
+          },
+          "lineNumber": {
+            "maxLength": 50,
+            "type": "string",
+            "nullable": true
+          },
+          "productId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "productCode": {
+            "maxLength": 50,
+            "type": "string",
+            "nullable": true
+          },
+          "productName": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "orderQuantity": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "warehouseControlDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "guidanceControlDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "machineInspectionDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "dateAndName": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "machineBuildDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "firstLineControlFirst": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "firstLineControlSecond": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "lineEquipments": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/LineEquipmentDto"
+            },
+            "nullable": true
+          },
+          "ebiKeys": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "headGauger": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "rollers": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "plasticCutter": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "coldHandBase": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "isTestMapAvailable": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "testMapNotes": {
+            "maxLength": 1000,
+            "type": "string",
+            "nullable": true
+          },
+          "packagingEquipments": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PackagingEquipmentDto"
+            },
+            "nullable": true
+          },
+          "planningExpertSignature": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "planningExpertSignatureDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "qcSupervisorSignature": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "qcSupervisorSignatureDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "designSupervisorSignature": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "designSupervisorSignatureDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "managementSignature": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "managementSignatureDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "packagingManagerSignature": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "packagingManagerSignatureDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "createdDate": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "additionalProperties": false
+      },
+      "LineChangeAnnouncementFormDto": {
+        "required": [
+          "formDate",
+          "number"
+        ],
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "number": {
+            "maxLength": 50,
+            "minLength": 1,
+            "type": "string"
+          },
+          "formDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "addressee": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "description": {
+            "maxLength": 2000,
+            "type": "string",
+            "nullable": true
+          },
+          "planningManagerSignature": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "factoryManagerSignature": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "lineChangeDetails": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/LineChangeDetailDto"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "LineChangeDetailDto": {
+        "required": [
+          "lineNumber"
+        ],
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "lineNumber": {
+            "maxLength": 50,
+            "minLength": 1,
+            "type": "string"
+          },
+          "currentProductName": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "currentProductCode": {
+            "maxLength": 50,
+            "type": "string",
+            "nullable": true
+          },
+          "currentProductId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "nextProductName": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "nextProductCode": {
+            "maxLength": 50,
+            "type": "string",
+            "nullable": true
+          },
+          "nextProductId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "averageProductionPerShift": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "remainingProduction": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "lineChangeDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "lineChangeTime": {
+            "maxLength": 20,
+            "type": "string",
+            "nullable": true
+          },
+          "displayOrder": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "additionalProperties": false
+      },
+      "LineEquipmentDto": {
+        "required": [
+          "equipmentType"
+        ],
+        "type": "object",
+        "properties": {
+          "equipmentType": {
+            "maxLength": 100,
+            "minLength": 1,
+            "type": "string"
+          },
+          "quantity": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "availableQuantity": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "supplyDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "notes": {
+            "maxLength": 500,
+            "type": "string",
+            "nullable": true
+          },
+          "displayOrder": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "additionalProperties": false
+      },
+      "PackagingEquipmentDto": {
+        "required": [
+          "equipmentName"
+        ],
+        "type": "object",
+        "properties": {
+          "equipmentName": {
+            "maxLength": 100,
+            "minLength": 1,
+            "type": "string"
+          },
+          "quantity": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "availableQuantity": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "supplyDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "notes": {
+            "maxLength": 500,
+            "type": "string",
+            "nullable": true
+          },
+          "displayOrder": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "additionalProperties": false
+      },
+      "ProductWarehouseDto": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "productCode": {
+            "type": "string",
+            "nullable": true
+          },
+          "productName": {
+            "type": "string",
+            "nullable": true
+          },
+          "market": {
+            "type": "string",
+            "nullable": true
+          },
+          "customer": {
+            "type": "string",
+            "nullable": true
+          },
+          "brimfulCapacity": {
+            "type": "number",
+            "format": "double"
+          },
+          "weight": {
+            "type": "number",
+            "format": "double"
+          },
+          "diameter": {
+            "type": "number",
+            "format": "double"
+          },
+          "height": {
+            "type": "number",
+            "format": "double"
+          },
+          "color": {
+            "type": "string",
+            "nullable": true
+          },
+          "finish": {
+            "type": "string",
+            "nullable": true
+          },
+          "numberOfBottlesInPallet": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "numberOfLayers": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "bottlesPerLayer": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "palletTotalWeight": {
+            "type": "number",
+            "format": "double"
+          },
+          "currentInventory": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "additionalProperties": false
+      },
+      "ProductWarehouseListDto": {
+        "type": "object",
+        "properties": {
+          "products": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ProductWarehouseDto"
+            },
+            "nullable": true
+          },
+          "totalCount": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "page": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "pageSize": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "additionalProperties": false
+      },
+      "ProductionDeviationDetailDto": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "productionPlanNumber": {
+            "maxLength": 50,
+            "type": "string",
+            "nullable": true
+          },
+          "productName": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "productCode": {
+            "maxLength": 50,
+            "type": "string",
+            "nullable": true
+          },
+          "productId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "lineNumber": {
+            "maxLength": 50,
+            "type": "string",
+            "nullable": true
+          },
+          "nominalQuantity": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "deviationFromConfirmedProduction": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "deviationReasons": {
+            "maxLength": 500,
+            "type": "string",
+            "nullable": true
+          },
+          "plannedDays": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "actualProductionDays": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "deviationFromPlannedDays": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "displayOrder": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "additionalProperties": false
+      },
+      "ProductionDeviationFormDto": {
+        "required": [
+          "formDate"
+        ],
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "number": {
+            "maxLength": 50,
+            "type": "string",
+            "nullable": true
+          },
+          "formDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "description": {
+            "maxLength": 2000,
+            "type": "string",
+            "nullable": true
+          },
+          "planningExpertSignature": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "factoryManagementSignature": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "productionDeviationDetails": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ProductionDeviationDetailDto"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ProductionFormDto": {
+        "required": [
+          "productName",
+          "productType"
+        ],
+        "type": "object",
+        "properties": {
+          "formNumber": {
+            "maxLength": 50,
+            "type": "string",
+            "nullable": true
+          },
+          "revisionDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "revisionNumber": {
+            "maxLength": 10,
+            "type": "string",
+            "nullable": true
+          },
+          "inquiryNumber": {
+            "maxLength": 50,
+            "type": "string",
+            "nullable": true
+          },
+          "productId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "productCode": {
+            "maxLength": 50,
+            "type": "string",
+            "nullable": true
+          },
+          "productType": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "productName": {
+            "maxLength": 200,
+            "minLength": 1,
+            "type": "string"
+          },
+          "productionStartDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "productionEndDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "quantityPerPallet": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "range": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "productionQuantity": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "machineCondition": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "moldCount": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "colorCount": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "palletCount": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "productRates": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "packagePhase": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "packageDiameter": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "totalTemperature": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "dailySchedules": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/DailyScheduleDto"
+            },
+            "nullable": true
+          },
+          "packaging": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "specialEquipment": {
+            "maxLength": 500,
+            "type": "string",
+            "nullable": true
+          },
+          "approvedSpecifications": {
+            "maxLength": 500,
+            "type": "string",
+            "nullable": true
+          },
+          "preparationTime": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "goodPeriod": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "guidance": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "coloringInspectionGuidance": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "babakSignature": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "submissionDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "planningSignature": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "planningSignatureDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "qualityControlSignature": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "qualityControlSignatureDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ProductionFormResponseDto": {
+        "required": [
+          "productName",
+          "productType"
+        ],
+        "type": "object",
+        "properties": {
+          "formNumber": {
+            "maxLength": 50,
+            "type": "string",
+            "nullable": true
+          },
+          "revisionDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "revisionNumber": {
+            "maxLength": 10,
+            "type": "string",
+            "nullable": true
+          },
+          "inquiryNumber": {
+            "maxLength": 50,
+            "type": "string",
+            "nullable": true
+          },
+          "productId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "productCode": {
+            "maxLength": 50,
+            "type": "string",
+            "nullable": true
+          },
+          "productType": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "productName": {
+            "maxLength": 200,
+            "minLength": 1,
+            "type": "string"
+          },
+          "productionStartDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "productionEndDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "quantityPerPallet": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "range": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "productionQuantity": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "machineCondition": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "moldCount": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "colorCount": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "palletCount": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "productRates": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "packagePhase": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "packageDiameter": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "totalTemperature": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "dailySchedules": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/DailyScheduleDto"
+            },
+            "nullable": true
+          },
+          "packaging": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "specialEquipment": {
+            "maxLength": 500,
+            "type": "string",
+            "nullable": true
+          },
+          "approvedSpecifications": {
+            "maxLength": 500,
+            "type": "string",
+            "nullable": true
+          },
+          "preparationTime": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "goodPeriod": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "guidance": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "coloringInspectionGuidance": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "babakSignature": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "submissionDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "planningSignature": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "planningSignatureDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "qualityControlSignature": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "qualityControlSignatureDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "createdDate": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "securitySchemes": {
+      "Bearer": {
+        "type": "http",
+        "description": "توکن JWT را وارد کنید. مثال: Bearer {your token}",
+        "scheme": "Bearer",
+        "bearerFormat": "JWT"
+      }
+    }
+  },
+  "security": [
+    {
+      "Bearer": [ ]
+    }
+  ]
+}
